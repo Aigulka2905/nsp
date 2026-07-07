@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git config *)",
+      "Bash(cat > *)",
+      "Bash(git init *)"
+    ],
+    "additionalDirectories": [
+      "/home/user/Документы/nsp"
+    ]
+  }
+}
